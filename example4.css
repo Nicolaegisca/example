@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: black;
+    cursor: pointer;
+
+}
+
+
+.theme-toggle button {
+    background: none;
+    border: 2px solid #333;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.theme-toggle button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle i {
+    font-size: 1.2rem;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: black;
+    margin-top: 20px;
+}
+
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.input-container input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 25px;
+}
+
+.input-container button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #667eea 0%, #4441db 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.input-container button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.input-container button:active {
+    transform: translateY(0);
+}
+
+.clear-btn {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.clear-btn button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.clear-btn button:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+}
+
+.clear-btn button:active {
+    transform: translateY(0);
+}
+
+/* Task list styles */
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.task-item {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.task-item:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.task-item.completed {
+    background-color: #e8f5e8;
+    opacity: 0.8;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #666;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.task-text:hover {
+    color: #007bff;
+}
+
+.complete-btn {
+    background-color: #17a2b8;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.complete-btn:hover {
+    background-color: #138496;
+    transform: scale(1.05);
+}
+
+.edit-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+.remove-btn {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+.empty-message {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Checkbox styling */
+.task-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #28a745;
+}
+
+/* Simple Night Mode */
+body.night-mode {
+    background: #1a1a1a;
+    color: #ffffff;
+}
+
+body.night-mode .container {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+body.night-mode nav {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid #333;
+}
+
+body.night-mode h1 {
+    color: #ffffff;
+}
+
+body.night-mode .theme-toggle button {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+body.night-mode .theme-toggle i {
+    color: #ffffff;
+}
+
+body.night-mode .input-container input {
+    background: #333;
+    border-color: #555;
+    color: #ffffff;
+}
+
+body.night-mode .input-container input::placeholder {
+    color: #aaa;
+}
+
+body.night-mode .task-item {
+    background: #333;
+    border: 1px solid #555;
+}
+
+body.night-mode .task-text {
+    color: #ffffff;
+}
+
+body.night-mode .empty-message {
+    background: #333;
+    color: #aaa;
+    border: 1px solid #555;
+}
+
+/* Simple Day Mode (default) */
+body.day-mode {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+}
+
+/* Smooth transitions */
+body,
+.container,
+nav,
+.task-item,
+.empty-message,
+.theme-toggle button,
+.theme-toggle i {
+    transition: all 0.3s ease;
+}
